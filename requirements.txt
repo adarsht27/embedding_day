@@ -1,0 +1,29 @@
+# Core (tested with these major versions in December 2026; newer minor versions should work)
+numpy
+scipy
+pandas
+scikit-learn
+matplotlib
+pyarrow
+jupyter
+ipykernel
+jupytext            # optional: lets you open the .py versions as notebooks
+
+# Embeddings and training
+torch>=2.2
+transformers>=5
+sentence-transformers[train]>=6.0     # the [train] extra brings accelerate and datasets
+datasets
+accelerate>=1.1
+
+# Notebook-specific
+gensim              # 02, 05
+umap-learn          # 05
+faiss-cpu           # 06, 09 (on a GPU machine, faiss-gpu may be available for your platform)
+rank-bm25           # 06, 07, 09
+mteb                # 07 (optional)
+
+# Optional extras
+openai              # 04, only if you want to try the API (set OPENAI_API_KEY)
+pypdf               # 09, to index PDFs
+gradio              # 09, to launch the little search UI

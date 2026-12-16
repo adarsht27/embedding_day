@@ -1,0 +1,28 @@
+[project]
+name = "embeddings-day"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.1",
+    "datasets>=5.2.0",
+    "faiss-cpu>=1.16.1",
+    "gensim>=4.4.0",
+    "gradio>=6.33.1",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "jupytext>=1.19.8",
+    "matplotlib>=3.11.2",
+    "mteb>=2.28.8",
+    "numpy>=2.5.5",
+    "openai>=3.71.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+    "pypdf>=7.4.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "sentence-transformers[train]>=6.0",
+    "torch>=2.2",
+    "transformers>=5",
+    "umap-learn>=0.6.0",
+]
