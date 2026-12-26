@@ -34,7 +34,7 @@ def get_device() -> str:
     return "cpu"
 
 
-def set_seed(seed: int = 27) -> None:
+def set_seed(seed: int = 42) -> None:
     """Seed python, numpy and (if installed) torch."""
     random.seed(seed)
     np.random.seed(seed)
